@@ -8,7 +8,7 @@
 ### Hi there 👋
 <div>
 <ul>
-<li><b>⭐ Name: Jordan Breña </b> </li>
+<li><b>⭐ Name: Jordan Breña B </b> </li>
 <li><b>🎓 Education: Automotive Engineering @ESIMEZ-IPN</b></li>
 <li><b>📍 Location: Mexico City 🇲🇽 </b> </li>	
 <li><b>📣 Languages: English & Spanish </b> </li>
